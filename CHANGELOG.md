@@ -2,6 +2,8 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.5.4] - 2026-11-30
+
 ## [1.5.3] - 2026-11-23
 
 ## [1.5.2] - 2026-11-16
