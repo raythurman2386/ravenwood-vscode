@@ -263,7 +263,7 @@
     "@types/node": "^26.6.6",
     "@types/vscode": "^1.97.0",
     "@vscode/test-web": "^0.0.81",
-    "@vscode/vsce": "^4.1.0",
+    "@vscode/vsce": "^4.1.1",
     "husky": "9.1.7",
     "lint-staged": "17.6.0",
     "rimraf": "6.1.3",
