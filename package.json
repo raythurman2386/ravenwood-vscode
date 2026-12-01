@@ -260,7 +260,7 @@
   },
   "devDependencies": {
     "@biomejs/biome": "^2.6.4",
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "@types/vscode": "^1.97.0",
     "@vscode/test-web": "^0.0.81",
     "@vscode/vsce": "^4.1.0",
