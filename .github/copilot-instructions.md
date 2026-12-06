@@ -47,6 +47,7 @@ npm run format         # Biome format --write
 ### Testing
 
 **No automated tests exist**. Manual testing only:
+
 ```bash
 npm test               # 648 tests across 52 suites
 npm run browser        # Launch VS Code web for testing
@@ -71,6 +72,7 @@ Every TypeScript file must include:
 ### Error Handling
 
 Use Promise-based file operations via the shared `writeJsonFile()`:
+
 ```typescript
 import { writeJsonFile } from './fsUtil';
 await writeJsonFile(path, data); // creates parent dir, writes JSON with 2-space indent

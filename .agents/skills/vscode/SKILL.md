@@ -322,6 +322,7 @@ No external test framework needed. Wire into CI via GitHub Actions.
 ### Release Workflow
 
 This repo uses a tag-triggered GitHub Actions workflow (`.github/workflows/stable_release.yml`) that:
+
 1. Runs tests
 2. Bumps version
 3. Builds `.vsix`
