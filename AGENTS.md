@@ -39,7 +39,7 @@ npm run format        # Biome format --write
 npm test              # Node built-in test runner (node:test + tsx)
 ```
 
-648 tests across 52 suites: structural (theme JSON shape, hex validation, workbench key coverage, realm JSON validation, package.json consistency), palette (color values match documented specs), contrast (WCAG accessibility checks), sync (buildSyntax default/italic variant coverage in sync), scope-safety (no overbroad TextMate scopes), build-combos (all 50 config combinations produce valid output), realms (10 realm palettes: validity, contrast, accent distinctness, bg gradient, dim integrity, realm-to-realm distinctness), semantic-workbench (getSemanticFromPalette, language coverage, workbench style isolation), validation (validateConfig catches typos), build-syntax (per-rule flag behavior: italicizeKeywords, onlyWhenItalicKeywords, italicKeywordsScope, italicComments), helpers-workbench (getCursorColor, getSelectionColors, getDiagnosticOpacity), exhaustiveness (never-branch throws on invalid enum values), highContrast flag values.
+750 tests across 53 suites: structural (theme JSON shape, hex validation, workbench key coverage, realm JSON validation, package.json consistency), palette (color values match documented specs), contrast (WCAG accessibility checks), sync (buildSyntax default/italic variant coverage in sync), scope-safety (no overbroad TextMate scopes), build-combos (all 50 config combinations produce valid output), realms (10 realm palettes: validity, contrast, accent distinctness, bg gradient, dim integrity, realm-to-realm distinctness), semantic-workbench (getSemanticFromPalette, language coverage, workbench style isolation), validation (validateConfig catches typos), build-syntax (per-rule flag behavior: italicizeKeywords, onlyWhenItalicKeywords, italicKeywordsScope, italicComments), helpers-workbench (getCursorColor, getSelectionColors, getDiagnosticOpacity), exhaustiveness (never-branch throws on invalid enum values), highContrast flag values.
 
 No automated browser/integration tests. Manual testing:
 
@@ -57,8 +57,8 @@ The project uses husky and lint-staged:
 ## Toolchain
 
 - **TypeScript 7.0.2** (native compiler) — installed as the single `typescript` package; `npx tsc` uses TS 7. TS 7 ships no programmatic API, so `typescript-eslint` cannot be used; type safety is enforced via `tsc --strict` in `tsconfig.json`.
-- **Biome 2.5.x** (Rust-based) — replaces ESLint + Prettier. Ships its own CST parser, so it works with TS 7 cleanly without depending on the TS programmatic API. Lints and formats in a single tool. Config in `biome.json`. VS Code extension: `biomejs.biome`.
-- **VS Code engine**: `^1.95.0`, `@types/vscode: 1.95.0`.
+- **Biome 2.6.x** (Rust-based) — replaces ESLint + Prettier. Ships its own CST parser, so it works with TS 7 cleanly without depending on the TS programmatic API. Lints and formats in a single tool. Config in `biome.json`. VS Code extension: `biomejs.biome`.
+- **VS Code engine**: `^1.97.0`, `@types/vscode: ^1.97.0`.
 
 ## Code Style Guidelines
 
@@ -116,9 +116,9 @@ import { getSyntax } from './syntax';
 
 ### Formatting
 
-#### Prettier Configuration
+#### Formatting Configuration
 
-The project uses Prettier with default settings. Key points:
+Biome handles formatting; Prettier is not used. Key points:
 
 - 2-space indentation
 - Single quotes for strings

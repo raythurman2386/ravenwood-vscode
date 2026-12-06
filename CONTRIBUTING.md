@@ -52,7 +52,7 @@ The source is organized into focused modules. See [ARCHITECTURE.md](ARCHITECTURE
 
 ### Linting & Formatting
 
-The project uses **Biome 2.5.x** (Rust-based) as a single tool for both linting and formatting, replacing the previous ESLint + Prettier stack.
+The project uses **Biome 2.6.x** (Rust-based) as a single tool for both linting and formatting, replacing the previous ESLint + Prettier stack.
 
 - `npm run lint` runs `biome check` (lint + format check).
 - `npm run format` auto-formats with `biome format --write`.
