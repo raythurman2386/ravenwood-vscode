@@ -79,7 +79,7 @@ See `references/palette.md` for the full color tables. Key rules:
 ### TypeScript
 
 - **TypeScript 7.0.2** (native compiler) — no programmatic API, so `typescript-eslint` cannot be used
-- **Biome 2.5.x** (Rust-based) — single tool for lint + format, config in `biome.json`
+- **Biome 2.6.x** (Rust-based) — single tool for lint + format, config in `biome.json`
 - `tsc --strict` in `tsconfig.json` enforces type safety
 - **Explicit types** on all function parameters and return types
 - **Interfaces** for config objects (see `src/interface.ts`)
@@ -113,7 +113,7 @@ See `references/palette.md` for the full color tables. Key rules:
 npm run compile        # Full build: clean -> tsc -> generate themes
 npm run compile:ts     # TypeScript only
 npm run compile:themes # Generate default theme JSONs
-npm test               # 648 tests (structural, palette, contrast, sync, scope-safety, build-combos, realms, semantic-workbench, validation, build-syntax, helpers-workbench, exhaustiveness)
+npm test               # 750 tests (structural, palette, contrast, sync, scope-safety, build-combos, realms, semantic-workbench, validation, build-syntax, helpers-workbench, exhaustiveness)
 npm run lint           # Biome check (lint + format check)
 npm run format         # Biome format --write
 npm run package        # Package .vsix

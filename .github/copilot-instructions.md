@@ -46,10 +46,10 @@ npm run format         # Biome format --write
 
 ### Testing
 
-**No automated tests exist**. Manual testing only:
+Automated tests run with `npm test` (Node's built-in `node:test` + `tsx`). Manual testing:
 
 ```bash
-npm test               # 648 tests across 52 suites
+npm test               # 750 tests across 53 suites
 npm run browser        # Launch VS Code web for testing
 # Or press F5 in VS Code to debug extension
 ```
